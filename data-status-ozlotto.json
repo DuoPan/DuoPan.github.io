@@ -1,8 +1,8 @@
 {
   "sourceName": "Lotterywest — official Oz Lotto results",
   "sourceUrl": "https://www.lotterywest.wa.gov.au/results/frequency-charts",
-  "lastAttemptAt": "2026-11-28T21:42:26.516Z",
-  "lastSuccessAt": "2026-11-28T21:42:26.516Z",
+  "lastAttemptAt": "2026-11-29T21:42:58.158Z",
+  "lastSuccessAt": "2026-11-29T21:42:58.158Z",
   "latestDrawDate": "2026-11-24",
   "status": "ok",
   "message": "Verified 99 draws against official results; added 0 draws.",
