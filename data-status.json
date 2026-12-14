@@ -1,8 +1,8 @@
 {
   "sourceName": "Lotterywest — official Powerball results",
   "sourceUrl": "https://www.lotterywest.wa.gov.au/results/frequency-charts",
-  "lastAttemptAt": "2026-12-13T05:35:57.173Z",
-  "lastSuccessAt": "2026-12-13T05:35:57.173Z",
+  "lastAttemptAt": "2026-12-14T04:59:52.164Z",
+  "lastSuccessAt": "2026-12-14T04:59:52.164Z",
   "latestDrawDate": "2026-12-10",
   "status": "ok",
   "message": "Verified 452 draws against official results; added 0 draws.",
