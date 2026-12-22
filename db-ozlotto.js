@@ -1,6 +1,7 @@
 // Australian Oz Lotto: current rules from 2022-05-17. Collection from 2025-01-01.
 // Official results: https://www.lotterywest.wa.gov.au/results/frequency-charts
 export default [
+  ["22/12/2026",13,14,21,22,23,30,47,1,36,46],
   ["15/12/2026",1,7,11,16,18,26,40,2,8,25],
   ["08/12/2026",2,3,7,16,21,41,42,6,23,38],
   ["01/12/2026",7,16,26,27,30,32,39,15,22,24],
