@@ -1,6 +1,7 @@
 // Australian Powerball: current rules from 2018-04-19.
 // Official results: https://www.lotterywest.wa.gov.au/results/frequency-charts
 export default [
+  ["24/12/2026",4,7,8,9,12,18,28,12],
   ["17/12/2026",9,13,14,19,20,26,28,6],
   ["10/12/2026",4,8,12,23,31,32,35,8],
   ["03/12/2026",1,2,5,8,10,21,33,15],
